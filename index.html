@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoSurvey — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0a0c0e;
+      color: #d0dce8;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: #00e676;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .logo-text {
+      font-size: 22px;
+      font-weight: 700;
+      color: #00e676;
+      letter-spacing: 2px;
+      font-family: monospace;
+    }
+
+    .logo-sub {
+      font-size: 12px;
+      color: #6a7a8a;
+      font-family: monospace;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #e8f0f8;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #6a7a8a;
+      margin-bottom: 40px;
+      font-family: monospace;
+    }
+
+    h2 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #00e676;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 36px 0 12px;
+      font-family: monospace;
+    }
+
+    p {
+      color: #b0c0d0;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      color: #b0c0d0;
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    .highlight {
+      background: #111520;
+      border-left: 3px solid #00e676;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+      color: #d0dce8;
+    }
+
+    .permission-row {
+      display: flex;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid #1a2236;
+    }
+
+    .permission-row:last-child {
+      border-bottom: none;
+    }
+
+    .perm-name {
+      font-family: monospace;
+      font-size: 13px;
+      color: #2979ff;
+      min-width: 260px;
+      flex-shrink: 0;
+    }
+
+    .perm-desc {
+      font-size: 14px;
+      color: #8899aa;
+    }
+
+    a {
+      color: #2979ff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: #111520;
+      border: 1px solid #1a2236;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 12px;
+    }
+
+    .contact-box p {
+      margin-bottom: 4px;
+    }
+
+    .meta {
+      font-family: monospace;
+      font-size: 13px;
+      color: #6a7a8a;
+    }
+
+    footer {
+      margin-top: 60px;
+      text-align: center;
+      font-size: 12px;
+      color: #3a4a5a;
+      font-family: monospace;
+    }
+
+    @media (max-width: 600px) {
+      .permission-row { flex-direction: column; gap: 4px; }
+      .perm-name { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="logo">
+      <div class="logo-icon">📡</div>
+      <div>
+        <div class="logo-text">GEOSURVEY</div>
+        <div class="logo-sub">SURVEY-GRADE GPS LOGGER</div>
+      </div>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: May 14, 2026</div>
+
+    <div class="highlight">
+      GeoSurvey does not collect, transmit, or share any personal data. All survey data — coordinates, photos, notes, raw GNSS logs — stays on your device.
+    </div>
+
+    <h2>Overview</h2>
+    <p>
+      GeoSurvey is an offline survey-grade GPS logger. It works entirely without internet access. No analytics, no advertising, no tracking, no crash reporters, no third-party SDKs.
+    </p>
+    <p>
+      The app is designed for surveyors, geologists, and field workers who need their position data to remain confidential. Nothing leaves your phone unless you explicitly tap a "share" button to export a file.
+    </p>
+
+    <h2>Data stored on your device</h2>
+    <p>GeoSurvey stores the following data locally on your device only:</p>
+    <ul>
+      <li><strong>Survey jobs and points</strong> — name, GPS coordinates, altitude, accuracy, quality bin, optional notes, optional code, optional pole height, optional photo, and timestamp. Stored in a local Room database.</li>
+      <li><strong>Designed and measured points</strong> — for stake-out and pickup workflows; coordinates plus tolerance / chainage metadata.</li>
+      <li><strong>Survey photos</strong> — JPEG files captured via the Android camera intent and saved to the app's private external-files folder. Each photo is linked to its survey point.</li>
+      <li><strong>Raw GNSS / RINEX recordings</strong> — when you start a RINEX 3.04 recording from the GNSS diagnostics screen, raw chip measurements (pseudorange, carrier phase, C/N0, doppler) are written to a local <code>.obs</code> file in the app's private files folder.</li>
+      <li><strong>Tracks</strong> — when track recording is enabled, the recorded GPS path (coordinates + timestamps + elevation) is saved locally on stop.</li>
+      <li><strong>App preferences</strong> — coordinate format, unit system, antenna pole height, backsight calibration offset, site shift, line stake-out endpoints, compass orientation, custom survey codes. Stored in local SharedPreferences.</li>
+    </ul>
+    <p>
+      This data never leaves your device automatically. It is not backed up to any cloud service by the app itself. You can delete any job, point, photo, or track at any time from within the app.
+    </p>
+
+    <h2>Location data</h2>
+    <p>
+      GeoSurvey uses your device's GPS / GNSS hardware (GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS, IRNSS) to determine your current position. Location data is used in real time to display coordinates, accuracy, satellite geometry, and stake-out guidance.
+    </p>
+    <p>
+      Location data is <strong>only stored when you explicitly save a survey point, capture an averaged measurement, save a recorded track, or record a RINEX session</strong>. While the app is running, the current GPS position is held in memory for navigation and display but is never written to storage automatically.
+    </p>
+
+    <h2>Photos</h2>
+    <p>
+      GeoSurvey can attach a photo to each survey point. Photos are taken by the device's stock camera app (launched via the standard <code>ACTION_IMAGE_CAPTURE</code> intent — GeoSurvey itself does not request the <code>CAMERA</code> permission and does not have direct access to your camera or photo library). The resulting JPEG is saved to GeoSurvey's private external-files folder and linked to the survey point. Photos are never uploaded.
+    </p>
+
+    <h2>Export and sharing</h2>
+    <p>
+      Exporting is always user-initiated. You can:
+    </p>
+    <ul>
+      <li>Export a job as <strong>CSV</strong> (name, code, lat, lon, altitude, quality, notes, photo path).</li>
+      <li>Share a single <strong>survey photo</strong> via the Android share sheet.</li>
+      <li>Share a <strong>RINEX 3.04 OBS file</strong> via the Android share sheet.</li>
+      <li>Share <strong>coordinates</strong> as a Google Maps URL.</li>
+    </ul>
+    <p>
+      In each case, the file or URL is handed to the Android system share sheet — you decide where it goes (email, messaging, cloud drive, etc.). GeoSurvey itself never transmits the data anywhere.
+    </p>
+
+    <h2>Permissions used</h2>
+    <div>
+      <div class="permission-row">
+        <div class="perm-name">ACCESS_FINE_LOCATION</div>
+        <div class="perm-desc">Required to get precise GPS coordinates for survey work.</div>
+      </div>
+      <div class="permission-row">
+        <div class="perm-name">ACCESS_COARSE_LOCATION</div>
+        <div class="perm-desc">Fallback location permission required by Android.</div>
+      </div>
+      <div class="permission-row">
+        <div class="perm-name">FOREGROUND_SERVICE</div>
+        <div class="perm-desc">Keeps GPS active while the app is open in the foreground.</div>
+      </div>
+      <div class="permission-row">
+        <div class="perm-name">FOREGROUND_SERVICE_LOCATION</div>
+        <div class="perm-desc">Required by Android 14+ for foreground location services.</div>
+      </div>
+      <div class="permission-row">
+        <div class="perm-name">POST_NOTIFICATIONS</div>
+        <div class="perm-desc">Displays the persistent "GPS active" notification while the location service is running (required by Android for foreground services).</div>
+      </div>
+      <div class="permission-row">
+        <div class="perm-name">VIBRATE</div>
+        <div class="perm-desc">Tactile feedback for stake-out arrival, capture confirmation, and warnings.</div>
+      </div>
+      <div class="permission-row">
+        <div class="perm-name">REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</div>
+        <div class="perm-desc">Lets you opt the app out of Android's battery-saver throttling so multi-hour field sessions don't drop GPS fixes. The system prompt is shown once and you can refuse.</div>
+      </div>
+    </div>
+
+    <h2>Third-party services</h2>
+    <p>
+      GeoSurvey does not use any third-party SDKs, analytics services, advertising networks, or crash reporting tools. The app makes no outbound network connections of any kind. You can verify this by running it in airplane mode — every feature except in-app updates (if enabled via Google Play) will continue to work.
+    </p>
+
+    <h2>Children's privacy</h2>
+    <p>
+      GeoSurvey does not knowingly collect any information from anyone, including children. The app has no accounts, no registration, and no data transmission.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this privacy policy changes, the updated version will be published at this URL. The "Last updated" date at the top of this page will reflect the change.
+    </p>
+
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p><strong style="color:#e8f0f8;">ForgeLabs Systems</strong></p>
+      <p>Developer of GeoSurvey</p>
+      <p>Email: <a href="mailto:iwelautomatyka@gmail.com">iwelautomatyka@gmail.com</a></p>
+      <p>Web: <a href="https://forgelabs.systems">forgelabs.systems</a></p>
+      <p class="meta" style="margin-top:10px;">Package: com.iwelautomatyka.geologger</p>
+    </div>
+
+    <footer>
+      &copy; 2026 ForgeLabs Systems &nbsp;·&nbsp; GeoSurvey Survey-grade GPS Logger
+    </footer>
+
+  </div>
+</body>
+</html>
